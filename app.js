@@ -3,16 +3,16 @@ let filteredItems = [];
 let activeType = 'all';
 
 const TREND_TOPICS = [
+  { label: 'AI', pattern: /\b(AI|GenAI|LLMs?)\b|\bartificial intelligence\b/ },
   { label: 'Ransomware', pattern: /\bransomware\b/i },
   { label: 'Zero-Day', pattern: /\bzero[-\s]?day\b/i },
   { label: 'Malware', pattern: /\bmalware\b/i },
   { label: 'Phishing', pattern: /\bphishing\b/i },
-  { label: 'AI', pattern: /\b(ai|artificial intelligence)\b/i },
-  { label: 'APT', pattern: /\b(apt|threat actor|espionage)\b/i },
+  { label: 'APT', pattern: /\b(APT|threat actor|espionage)\b/i },
   { label: 'Chrome', pattern: /\bchrome\b/i },
   { label: 'Linux', pattern: /\blinux\b/i },
   { label: 'Windows', pattern: /\bwindows\b/i },
-  { label: 'Cloud', pattern: /\b(cloud|aws|azure|gcp)\b/i }
+  { label: 'Cloud', pattern: /\b(cloud|AWS|Azure|GCP)\b/i }
 ];
 
 async function init() {
@@ -96,7 +96,6 @@ function applyFilters() {
   const rawQuery = document.getElementById('searchInput').value.trim();
   const source = document.getElementById('sourceSelect').value;
 
-  // Use whole-word matching when clicking a sidebar topic tag
   const matchedTopic = TREND_TOPICS.find(t => t.label.toLowerCase() === rawQuery.toLowerCase());
   const queryRegex = matchedTopic
     ? matchedTopic.pattern
