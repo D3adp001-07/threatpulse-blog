@@ -1,6 +1,9 @@
 let allItems = [];
 let filteredItems = [];
 let activeType = 'all';
+let activeDateRange = 'all';
+let exactDate = '';
+let groupByDate = false;
 
 const TREND_TOPICS = [
   { label: 'AI', pattern: /\b(AI|GenAI|LLMs?)\b|\bartificial intelligence\b/ },
@@ -19,14 +22,24 @@ async function init() {
   try {
     const res = await fetch('blog_feed.json?t=' + Date.now());
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    allItems = await res.json();
+    const raw = await res.json();
+
+    allItems = raw.map(item => {
+      const parsed = new Date(item.published || item.fetched_at);
+      return {
+        ...item,
+        _timestamp: isNaN(parsed) ? 0 : parsed.getTime(),
+        _dateKey: isNaN(parsed) ? 'Unknown Date' : parsed.toISOString().slice(0, 10)
+      };
+    });
+
     populateSources();
     updateStats();
     buildTrends();
     applyFilters();
   } catch (e) {
-    document.getElementById('feedGrid').innerHTML =
-      '<p style="color: var(--danger);">Error loading blog_feed.json: ' + e.message + '</p>';
+    document.getElementById('feedContainer').innerHTML =
+      '<p style="color: #fb7185;">Error loading blog_feed.json: ' + e.message + '</p>';
   }
 }
 
@@ -59,7 +72,7 @@ function buildTrends() {
   cveContainer.innerHTML = topCves.length
     ? topCves.map(([cve, count]) => `
         <div class="trend-item" onclick="quickSearch('${cve}')">
-          <span style="font-family: 'JetBrains Mono', monospace; color: var(--warning);">${cve}</span>
+          <span style="font-family: 'JetBrains Mono', monospace; color: #fbbf24;">${cve}</span>
           <span class="trend-count">${count}</span>
         </div>`).join('')
     : '<div style="color: var(--text-secondary); font-size: 0.85rem;">No CVEs tracked yet.</div>';
@@ -88,6 +101,44 @@ function setType(type, btn) {
   applyFilters();
 }
 
+function setDateRange(range, btn) {
+  activeDateRange = range;
+  exactDate = '';
+  document.getElementById('exactDateInput').value = '';
+  document.querySelectorAll('.date-presets .chip-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilters();
+}
+
+function setExactDate(dateStr) {
+  exactDate = dateStr;
+  activeDateRange = 'exact';
+  document.querySelectorAll('.date-presets .chip-btn').forEach(b => b.classList.remove('active'));
+  applyFilters();
+}
+
+function toggleGroupByDate() {
+  groupByDate = !groupByDate;
+  document.getElementById('groupToggleBtn').classList.toggle('active', groupByDate);
+  applyFilters();
+}
+
+function resetAllFilters() {
+  document.getElementById('searchInput').value = '';
+  document.getElementById('sourceSelect').value = 'all';
+  document.getElementById('exactDateInput').value = '';
+  document.getElementById('sortSelect').value = 'newest';
+  exactDate = '';
+  activeDateRange = 'all';
+  activeType = 'all';
+
+  document.querySelectorAll('.tab-btn').forEach((b, i) => b.classList.toggle('active', i === 0));
+  document.querySelectorAll('.date-presets .chip-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.range === 'all');
+  });
+  applyFilters();
+}
+
 function escapeRegex(str) {
   return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
@@ -95,30 +146,96 @@ function escapeRegex(str) {
 function applyFilters() {
   const rawQuery = document.getElementById('searchInput').value.trim();
   const source = document.getElementById('sourceSelect').value;
+  const sortOrder = document.getElementById('sortSelect').value;
 
   const matchedTopic = TREND_TOPICS.find(t => t.label.toLowerCase() === rawQuery.toLowerCase());
   const queryRegex = matchedTopic
     ? matchedTopic.pattern
     : (rawQuery ? new RegExp(escapeRegex(rawQuery), 'i') : null);
 
+  const now = new Date();
+  const todayKey = now.toISOString().slice(0, 10);
+  const ms7d = 7 * 24 * 60 * 60 * 1000;
+  const ms30d = 30 * 24 * 60 * 60 * 1000;
+
   filteredItems = allItems.filter(item => {
     const matchesType = activeType === 'all' || item.type === activeType;
     const matchesSource = source === 'all' || item.source === source;
     const text = `${item.title} ${item.summary} ${(item.cves || []).join(' ')}`;
     const matchesQuery = !queryRegex || queryRegex.test(text);
-    return matchesType && matchesSource && matchesQuery;
+
+    let matchesDate = true;
+    if (exactDate) {
+      matchesDate = item._dateKey === exactDate;
+    } else if (activeDateRange === 'today') {
+      matchesDate = item._dateKey === todayKey;
+    } else if (activeDateRange === '7d') {
+      matchesDate = item._timestamp > 0 && (now.getTime() - item._timestamp) <= ms7d;
+    } else if (activeDateRange === '30d') {
+      matchesDate = item._timestamp > 0 && (now.getTime() - item._timestamp) <= ms30d;
+    }
+
+    return matchesType && matchesSource && matchesQuery && matchesDate;
   });
+
+  filteredItems.sort((a, b) => {
+    return sortOrder === 'newest' ? b._timestamp - a._timestamp : a._timestamp - b._timestamp;
+  });
+
+  const hasActiveFilter = rawQuery || source !== 'all' || activeType !== 'all' || activeDateRange !== 'all' || exactDate;
+  document.getElementById('resetBtn').classList.toggle('visible', Boolean(hasActiveFilter));
 
   renderFeed(filteredItems);
 }
 
+function renderCardHTML(item, index) {
+  return `
+    <article class="card" onclick="openModalByIndex(${index})">
+      ${item.image ? `<img class="card-thumb" src="${item.image}" alt="" onerror="this.style.display='none'">` : ''}
+      <div class="card-content">
+        <div class="meta-row">
+          <span class="source-badge ${item.type}">${item.source}</span>
+          <span>${formatDate(item.published || item.fetched_at)}</span>
+        </div>
+        <h3 class="card-title">${item.title}</h3>
+        <p class="card-summary">${item.summary}</p>
+        <div class="tag-row">
+          ${(item.cves || []).map(c => `<span class="cve-pill">${c}</span>`).join('')}
+        </div>
+      </div>
+    </article>`;
+}
+
 function renderFeed(items) {
   const heroSlot = document.getElementById('heroSlot');
-  const grid = document.getElementById('feedGrid');
+  const container = document.getElementById('feedContainer');
 
   if (!items.length) {
     heroSlot.innerHTML = '';
-    grid.innerHTML = '<p style="color: var(--text-secondary);">No matching threat reports found.</p>';
+    container.innerHTML = '<div class="widget" style="text-align:center; padding: 40px; color: var(--text-secondary);">No threat reports match your selected date or filter criteria.</div>';
+    return;
+  }
+
+  if (groupByDate) {
+    heroSlot.innerHTML = '';
+    const groups = {};
+    items.forEach((item, index) => {
+      const label = formatDate(item.published || item.fetched_at);
+      if (!groups[label]) groups[label] = [];
+      groups[label].push({ item, index });
+    });
+
+    container.innerHTML = Object.entries(groups).map(([dateLabel, entries]) => `
+      <section class="date-group-section">
+        <div class="date-group-header">
+          <span class="date-group-badge">${dateLabel}</span>
+          <span class="date-group-count">${entries.length} report${entries.length > 1 ? 's' : ''}</span>
+        </div>
+        <div class="cards-grid">
+          ${entries.map(e => renderCardHTML(e.item, e.index)).join('')}
+        </div>
+      </section>
+    `).join('');
     return;
   }
 
@@ -139,21 +256,7 @@ function renderFeed(items) {
       ${lead.image ? `<img class="hero-img" src="${lead.image}" alt="" onerror="this.style.display='none'">` : ''}
     </article>`;
 
-  grid.innerHTML = items.slice(1).map((item, idx) => `
-    <article class="card" onclick="openModalByIndex(${idx + 1})">
-      ${item.image ? `<img class="card-thumb" src="${item.image}" alt="" onerror="this.style.display='none'">` : ''}
-      <div class="card-content">
-        <div class="meta-row">
-          <span class="source-badge ${item.type}">${item.source}</span>
-          <span>${formatDate(item.published || item.fetched_at)}</span>
-        </div>
-        <h3 class="card-title">${item.title}</h3>
-        <p class="card-summary">${item.summary}</p>
-        <div class="tag-row">
-          ${(item.cves || []).map(c => `<span class="cve-pill">${c}</span>`).join('')}
-        </div>
-      </div>
-    </article>`).join('');
+  container.innerHTML = `<div class="cards-grid">${items.slice(1).map((item, idx) => renderCardHTML(item, idx + 1)).join('')}</div>`;
 }
 
 function formatDate(dateStr) {
@@ -166,11 +269,11 @@ function openModalByIndex(index) {
   if (!item) return;
   document.getElementById('modalBody').innerHTML = `
     <span class="source-badge ${item.type}">${item.source}</span>
-    <h2 style="margin: 12px 0;">${item.title}</h2>
+    <h2 style="margin: 14px 0 8px;">${item.title}</h2>
     <p style="color: var(--text-secondary); font-size: 0.85rem;">Published: ${formatDate(item.published || item.fetched_at)}</p>
-    ${item.due_date ? `<p style="color: var(--danger); font-weight: 600;">CISA Remediation Due Date: ${item.due_date}</p>` : ''}
-    <p style="line-height: 1.65; margin-top: 14px;">${item.summary}</p>
-    <div class="tag-row" style="margin-top: 14px;">
+    ${item.due_date ? `<p style="color: #fb7185; font-weight: 600;">CISA Remediation Due Date: ${item.due_date}</p>` : ''}
+    <p style="line-height: 1.68; margin-top: 14px; color: #cbd5e1;">${item.summary}</p>
+    <div class="tag-row" style="margin-top: 16px;">
       ${(item.cves || []).map(c => `<span class="cve-pill">${c}</span>`).join('')}
     </div>
     <a class="btn-primary" href="${item.url}" target="_blank" rel="noopener">Read Full Source Report ↗</a>
