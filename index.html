@@ -5,36 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ThreatPulse | Cyber Security & Threat Intelligence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-main: #090d16;
-      --bg-card: #111827;
-      --bg-card-hover: #172033;
-      --border: #1f2937;
-      --border-accent: #374151;
-      --text-primary: #f9fafb;
-      --text-secondary: #9ca3af;
-      --accent: #06b6d4;
-      --accent-glow: rgba(6, 182, 212, 0.15);
-      --danger: #ef4444;
-      --danger-bg: rgba(239, 68, 68, 0.15);
-      --warning: #f59e0b;
-      --warning-bg: rgba(245, 158, 11, 0.15);
+      --bg-base: #060913;
+      --bg-surface: rgba(15, 23, 42, 0.72);
+      --bg-surface-hover: rgba(23, 34, 59, 0.9);
+      --border: rgba(148, 163, 184, 0.14);
+      --border-bright: rgba(56, 189, 248, 0.45);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --cyan: #22d3ee;
+      --blue: #3b82f6;
+      --violet: #a855f7;
+      --emerald: #10b981;
+      --amber: #f59e0b;
+      --crimson: #f43f5e;
+      --gradient-brand: linear-gradient(135deg, #22d3ee 0%, #3b82f6 50%, #a855f7 100%);
+      --gradient-danger: linear-gradient(135deg, #f43f5e 0%, #fb7185 100%);
     }
 
     * { box-sizing: border-box; }
     body {
       font-family: 'Inter', system-ui, sans-serif;
-      background: var(--bg-main);
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 15% 0%, rgba(34, 211, 238, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 85% 10%, rgba(168, 85, 247, 0.12) 0%, transparent 40%),
+        linear-gradient(rgba(148, 163, 184, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
       color: var(--text-primary);
       margin: 0;
       line-height: 1.5;
+      min-height: 100vh;
     }
 
+    /* Top Glass Navbar */
     .navbar {
-      background: rgba(17, 24, 39, 0.85);
-      backdrop-filter: blur(12px);
+      background: rgba(6, 9, 19, 0.82);
+      backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
@@ -42,7 +52,7 @@
       padding: 14px 24px;
     }
     .nav-inner {
-      max-width: 1280px;
+      max-width: 1320px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
@@ -53,18 +63,52 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 1.25rem;
-      letter-spacing: -0.02em;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
     }
-    .brand span { color: var(--accent); }
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--gradient-brand);
+      display: grid;
+      place-items: center;
+      color: #060913;
+      font-weight: 800;
+      box-shadow: 0 0 20px rgba(34, 211, 238, 0.35);
+    }
+    .brand-text span {
+      background: var(--gradient-brand);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--emerald);
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 3px 10px;
+      border-radius: 99px;
+    }
     .pulse-dot {
-      width: 10px;
-      height: 10px;
-      background: #10b981;
+      width: 7px;
+      height: 7px;
+      background: var(--emerald);
       border-radius: 50%;
-      box-shadow: 0 0 10px #10b981;
+      box-shadow: 0 0 8px var(--emerald);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
     }
 
     .controls {
@@ -73,107 +117,225 @@
       flex-wrap: wrap;
       align-items: center;
     }
-    input[type="search"], select {
-      background: #090d16;
-      border: 1px solid var(--border-accent);
+    input[type="search"], input[type="date"], select {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border);
       color: var(--text-primary);
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-size: 0.88rem;
+      padding: 8px 13px;
+      border-radius: 9px;
+      font-size: 0.86rem;
+      font-family: inherit;
       outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
     }
-    input[type="search"]:focus, select:focus { border-color: var(--accent); }
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(0.8);
+      cursor: pointer;
+    }
+    input:focus, select:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.15);
+    }
+
     .tab-group {
       display: flex;
-      background: #090d16;
+      background: rgba(15, 23, 42, 0.9);
       padding: 3px;
-      border-radius: 8px;
+      border-radius: 9px;
       border: 1px solid var(--border);
     }
     .tab-btn {
       background: transparent;
       border: none;
       color: var(--text-secondary);
-      padding: 6px 12px;
-      border-radius: 6px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-    }
-    .tab-btn.active {
-      background: var(--accent);
-      color: #090d16;
+      padding: 6px 13px;
+      border-radius: 7px;
+      font-size: 0.84rem;
       font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn:hover { color: var(--text-primary); }
+    .tab-btn.active {
+      background: var(--gradient-brand);
+      color: #060913;
+      box-shadow: 0 2px 10px rgba(34, 211, 238, 0.25);
     }
 
     .container {
-      max-width: 1280px;
+      max-width: 1320px;
       margin: 24px auto;
-      padding: 0 24px;
+      padding: 0 24px 48px;
     }
 
+    /* Colorful Stat Cards */
     .stats-bar {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 14px;
-      margin-bottom: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
     }
     .stat-card {
-      background: var(--bg-card);
+      background: var(--bg-surface);
+      backdrop-filter: blur(12px);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 18px;
+      border-radius: 14px;
+      padding: 16px 20px;
+      position: relative;
+      overflow: hidden;
     }
-    .stat-label { font-size: 0.78rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; }
-    .stat-val { font-size: 1.5rem; font-weight: 700; margin-top: 4px; font-family: 'JetBrains Mono', monospace; }
+    .stat-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent-line, var(--gradient-brand));
+    }
+    .stat-label { font-size: 0.76rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+    .stat-val { font-size: 1.7rem; font-weight: 800; margin-top: 6px; font-family: 'JetBrains Mono', monospace; }
 
+    /* Date & View Toolbar */
+    .date-toolbar {
+      background: var(--bg-surface);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 18px;
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .date-presets {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .toolbar-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--cyan);
+      margin-right: 4px;
+    }
+    .chip-btn {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip-btn:hover { border-color: var(--cyan); color: var(--text-primary); }
+    .chip-btn.active {
+      background: rgba(34, 211, 238, 0.16);
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+    .view-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .reset-btn {
+      background: rgba(244, 63, 94, 0.14);
+      border: 1px solid rgba(244, 63, 94, 0.4);
+      color: #fda4af;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: none;
+    }
+    .reset-btn.visible { display: inline-block; }
+
+    /* Main Grid */
     .layout-grid {
       display: grid;
       grid-template-columns: 1fr 320px;
       gap: 24px;
       align-items: start;
     }
-    @media (max-width: 960px) {
+    @media (max-width: 980px) {
       .layout-grid { grid-template-columns: 1fr; }
     }
 
+    /* Featured Hero Card */
     .hero-card {
-      background: linear-gradient(145deg, #111827, #0f172a);
-      border: 1px solid var(--border-accent);
-      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.85), rgba(15, 23, 42, 0.92));
+      border: 1px solid var(--border-bright);
+      border-radius: 16px;
       overflow: hidden;
       margin-bottom: 24px;
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
+      grid-template-columns: 1.25fr 1fr;
       cursor: pointer;
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      box-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.6), 0 0 25px rgba(34, 211, 238, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    .hero-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .hero-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.7), 0 0 30px rgba(34, 211, 238, 0.18);
+    }
     .hero-card.no-img { grid-template-columns: 1fr; }
-    @media (max-width: 700px) { .hero-card { grid-template-columns: 1fr; } }
-    .hero-body { padding: 24px; display: flex; flex-direction: column; justify-content: center; }
-    .hero-img { width: 100%; height: 100%; min-height: 220px; object-fit: cover; background: #1f2937; }
-    .hero-title { font-size: 1.45rem; font-weight: 700; margin: 10px 0; line-height: 1.3; }
+    @media (max-width: 720px) { .hero-card { grid-template-columns: 1fr; } }
+    .hero-body { padding: 26px; display: flex; flex-direction: column; justify-content: center; }
+    .hero-img { width: 100%; height: 100%; min-height: 240px; object-fit: cover; background: #1e293b; }
+    .hero-title { font-size: 1.5rem; font-weight: 800; margin: 12px 0; line-height: 1.3; }
+
+    /* Cards & Date Group Headers */
+    .date-group-section { margin-bottom: 28px; }
+    .date-group-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .date-group-badge {
+      background: var(--gradient-brand);
+      color: #060913;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 99px;
+    }
+    .date-group-count {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
 
     .cards-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
       gap: 18px;
     }
     .card {
-      background: var(--bg-card);
+      background: var(--bg-surface);
+      backdrop-filter: blur(10px);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       cursor: pointer;
-      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
     }
     .card:hover {
-      background: var(--bg-card-hover);
-      border-color: var(--border-accent);
-      transform: translateY(-2px);
+      background: var(--bg-surface-hover);
+      border-color: var(--border-bright);
+      transform: translateY(-3px);
     }
     .card-thumb {
       width: 100%;
@@ -192,42 +354,51 @@
       margin-bottom: 10px;
     }
     .source-badge {
-      padding: 3px 8px;
-      border-radius: 5px;
-      font-weight: 600;
-      font-size: 0.72rem;
-      letter-spacing: 0.03em;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.71rem;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
-      background: var(--accent-glow);
-      color: var(--accent);
+      background: rgba(34, 211, 238, 0.14);
+      color: var(--cyan);
+      border: 1px solid rgba(34, 211, 238, 0.25);
     }
-    .source-badge.advisory { background: var(--danger-bg); color: var(--danger); }
-    .card-title { font-size: 1.05rem; font-weight: 600; margin: 0 0 10px 0; color: var(--text-primary); }
+    .source-badge.advisory {
+      background: rgba(244, 63, 94, 0.16);
+      color: #fb7185;
+      border-color: rgba(244, 63, 94, 0.35);
+    }
+    .card-title { font-size: 1.05rem; font-weight: 700; margin: 0 0 10px 0; color: var(--text-primary); }
     .card-summary { font-size: 0.88rem; color: var(--text-secondary); margin: 0 0 14px 0; flex: 1; }
     .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
     .cve-pill {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.75rem;
-      background: var(--warning-bg);
-      color: var(--warning);
-      border: 1px solid rgba(245, 158, 11, 0.3);
+      font-size: 0.74rem;
+      background: rgba(245, 158, 11, 0.14);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.35);
       padding: 2px 8px;
-      border-radius: 4px;
+      border-radius: 5px;
     }
 
+    /* Sidebar Widgets */
     .sidebar { display: flex; flex-direction: column; gap: 20px; }
     .widget {
-      background: var(--bg-card);
+      background: var(--bg-surface);
+      backdrop-filter: blur(12px);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       padding: 18px;
     }
     .widget-title {
-      font-size: 0.9rem;
+      font-size: 0.85rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--accent);
+      letter-spacing: 0.06em;
+      background: var(--gradient-brand);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
       margin: 0 0 14px 0;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
@@ -237,26 +408,34 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: #090d16;
-      padding: 8px 12px;
-      border-radius: 8px;
+      background: rgba(6, 9, 19, 0.75);
+      padding: 9px 12px;
+      border-radius: 9px;
       border: 1px solid var(--border);
       font-size: 0.85rem;
+      font-weight: 500;
       cursor: pointer;
+      transition: all 0.15s;
     }
-    .trend-item:hover { border-color: var(--accent); }
+    .trend-item:hover {
+      border-color: var(--cyan);
+      background: rgba(34, 211, 238, 0.08);
+    }
     .trend-count {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.75rem;
-      background: var(--border);
-      padding: 2px 7px;
+      background: rgba(148, 163, 184, 0.14);
+      color: var(--cyan);
+      padding: 2px 8px;
       border-radius: 99px;
     }
 
+    /* Quick-Read Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.75);
+      background: rgba(3, 7, 18, 0.82);
+      backdrop-filter: blur(6px);
       display: none;
       align-items: center;
       justify-content: center;
@@ -265,35 +444,36 @@
     }
     .modal-backdrop.open { display: flex; }
     .modal {
-      background: var(--bg-card);
-      border: 1px solid var(--border-accent);
-      border-radius: 14px;
-      max-width: 640px;
+      background: #0f172a;
+      border: 1px solid var(--border-bright);
+      border-radius: 16px;
+      max-width: 650px;
       width: 100%;
-      padding: 26px;
+      padding: 28px;
       position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
     }
     .modal-close {
       position: absolute;
       top: 16px;
       right: 16px;
-      background: var(--border);
+      background: rgba(148, 163, 184, 0.15);
       border: none;
       color: #fff;
-      width: 30px;
-      height: 30px;
-      border-radius: 6px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
       cursor: pointer;
     }
     .btn-primary {
       display: inline-block;
-      margin-top: 18px;
-      background: var(--accent);
-      color: #090d16;
-      font-weight: 600;
+      margin-top: 20px;
+      background: var(--gradient-brand);
+      color: #060913;
+      font-weight: 700;
       text-decoration: none;
-      padding: 10px 18px;
-      border-radius: 8px;
+      padding: 10px 20px;
+      border-radius: 9px;
       font-size: 0.9rem;
     }
   </style>
@@ -302,8 +482,9 @@
   <nav class="navbar">
     <div class="nav-inner">
       <div class="brand">
-        <div class="pulse-dot"></div>
-        Threat<span>Pulse</span>
+        <div class="brand-icon">TP</div>
+        <div class="brand-text">Threat<span>Pulse</span></div>
+        <span class="live-pill"><span class="pulse-dot"></span> Live Feed</span>
       </div>
       <div class="controls">
         <input type="search" id="searchInput" placeholder="Search CVEs, malware, vendors..." oninput="applyFilters()">
@@ -321,28 +502,49 @@
 
   <main class="container">
     <section class="stats-bar">
-      <div class="stat-card">
+      <div class="stat-card" style="--accent-line: linear-gradient(90deg, #22d3ee, #3b82f6);">
         <div class="stat-label">Tracked Intel Items</div>
         <div class="stat-val" id="statTotal">0</div>
       </div>
-      <div class="stat-card">
+      <div class="stat-card" style="--accent-line: linear-gradient(90deg, #f43f5e, #fb7185);">
         <div class="stat-label">CISA Known Exploited</div>
-        <div class="stat-val" style="color: var(--danger);" id="statCisa">0</div>
+        <div class="stat-val" style="color: #fb7185;" id="statCisa">0</div>
       </div>
-      <div class="stat-card">
+      <div class="stat-card" style="--accent-line: linear-gradient(90deg, #f59e0b, #fbbf24);">
         <div class="stat-label">Unique CVEs Mentioned</div>
-        <div class="stat-val" style="color: var(--warning);" id="statCves">0</div>
+        <div class="stat-val" style="color: #fbbf24;" id="statCves">0</div>
       </div>
-      <div class="stat-card">
-        <div class="stat-label">Active Feeds</div>
-        <div class="stat-val" style="color: var(--accent);" id="statSources">0</div>
+      <div class="stat-card" style="--accent-line: linear-gradient(90deg, #a855f7, #ec4899);">
+        <div class="stat-label">Active Intel Feeds</div>
+        <div class="stat-val" style="color: #c084fc;" id="statSources">0</div>
+      </div>
+    </section>
+
+    <!-- Date-Wise Viewing & Timeline Controls -->
+    <section class="date-toolbar">
+      <div class="date-presets">
+        <span class="toolbar-label">Date View:</span>
+        <button class="chip-btn active" data-range="all" onclick="setDateRange('all', this)">All Dates</button>
+        <button class="chip-btn" data-range="today" onclick="setDateRange('today', this)">Today</button>
+        <button class="chip-btn" data-range="7d" onclick="setDateRange('7d', this)">Last 7 Days</button>
+        <button class="chip-btn" data-range="30d" onclick="setDateRange('30d', this)">Last 30 Days</button>
+        <input type="date" id="exactDateInput" title="Filter by specific date" onchange="setExactDate(this.value)">
+      </div>
+
+      <div class="view-actions">
+        <select id="sortSelect" onchange="applyFilters()" title="Sort order">
+          <option value="newest">Newest First</option>
+          <option value="oldest">Oldest First</option>
+        </select>
+        <button class="chip-btn" id="groupToggleBtn" onclick="toggleGroupByDate()">Group by Date</button>
+        <button class="reset-btn" id="resetBtn" onclick="resetAllFilters()">Reset Filters</button>
       </div>
     </section>
 
     <div class="layout-grid">
       <div>
         <div id="heroSlot"></div>
-        <div class="cards-grid" id="feedGrid">Loading threat intelligence...</div>
+        <div id="feedContainer">Loading threat intelligence...</div>
       </div>
 
       <aside class="sidebar">
@@ -365,6 +567,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
