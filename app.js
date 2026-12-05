@@ -18,6 +18,13 @@ const TREND_TOPICS = [
   { label: 'Cloud', pattern: /\b(cloud|AWS|Azure|GCP)\b/i }
 ];
 
+function toLocalDateKey(dateObj) {
+  const year = dateObj.getFullYear();
+  const month = String(dateObj.getMonth() + 1).padStart(2, '0');
+  const day = String(dateObj.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
 async function init() {
   try {
     const res = await fetch('blog_feed.json?t=' + Date.now());
@@ -29,7 +36,7 @@ async function init() {
       return {
         ...item,
         _timestamp: isNaN(parsed) ? 0 : parsed.getTime(),
-        _dateKey: isNaN(parsed) ? 'Unknown Date' : parsed.toISOString().slice(0, 10)
+        _dateKey: isNaN(parsed) ? 'Unknown Date' : toLocalDateKey(parsed)
       };
     });
 
@@ -154,7 +161,7 @@ function applyFilters() {
     : (rawQuery ? new RegExp(escapeRegex(rawQuery), 'i') : null);
 
   const now = new Date();
-  const todayKey = now.toISOString().slice(0, 10);
+  const todayKey = toLocalDateKey(now);
   const ms7d = 7 * 24 * 60 * 60 * 1000;
   const ms30d = 30 * 24 * 60 * 60 * 1000;
 
