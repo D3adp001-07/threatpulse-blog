@@ -1,0 +1,35 @@
+name: Update Cyber Threat Feed
+
+on:
+  schedule:
+    - cron: '15 * * * *' # Runs automatically every hour at minute 15
+  workflow_dispatch:      # Adds a manual "Run workflow" button on GitHub
+
+permissions:
+  contents: write         # Allows GitHub Actions to save updated JSON files
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install feedparser requests
+
+      - name: Run threat aggregator
+        run: python fetch_threats.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add blog_feed.json seen_ids.json
+          git diff --staged --quiet || git commit -m "Auto-update cyber feed"
+          git push
