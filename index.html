@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThreatPulse | Cyber Security & Threat Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #090d16;
+      --bg-card: #111827;
+      --bg-card-hover: #172033;
+      --border: #1f2937;
+      --border-accent: #374151;
+      --text-primary: #f9fafb;
+      --text-secondary: #9ca3af;
+      --accent: #06b6d4;
+      --accent-glow: rgba(6, 182, 212, 0.15);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.15);
+      --warning: #f59e0b;
+      --warning-bg: rgba(245, 158, 11, 0.15);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .navbar {
+      background: rgba(17, 24, 39, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      padding: 14px 24px;
+    }
+    .nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+    .brand span { color: var(--accent); }
+    .pulse-dot {
+      width: 10px;
+      height: 10px;
+      background: #10b981;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #10b981;
+    }
+
+    .controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    input[type="search"], select {
+      background: #090d16;
+      border: 1px solid var(--border-accent);
+      color: var(--text-primary);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    input[type="search"]:focus, select:focus { border-color: var(--accent); }
+    .tab-group {
+      display: flex;
+      background: #090d16;
+      padding: 3px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #090d16;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 24px auto;
+      padding: 0 24px;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+    }
+    .stat-label { font-size: 0.78rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; }
+    .stat-val { font-size: 1.5rem; font-weight: 700; margin-top: 4px; font-family: 'JetBrains Mono', monospace; }
+
+    .layout-grid {
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .layout-grid { grid-template-columns: 1fr; }
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, #111827, #0f172a);
+      border: 1px solid var(--border-accent);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .hero-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .hero-card.no-img { grid-template-columns: 1fr; }
+    @media (max-width: 700px) { .hero-card { grid-template-columns: 1fr; } }
+    .hero-body { padding: 24px; display: flex; flex-direction: column; justify-content: center; }
+    .hero-img { width: 100%; height: 100%; min-height: 220px; object-fit: cover; background: #1f2937; }
+    .hero-title { font-size: 1.45rem; font-weight: 700; margin: 10px 0; line-height: 1.3; }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-accent);
+      transform: translateY(-2px);
+    }
+    .card-thumb {
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      border-bottom: 1px solid var(--border);
+    }
+    .card-content { padding: 18px; flex: 1; display: flex; flex-direction: column; }
+    .meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+    .source-badge {
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-weight: 600;
+      font-size: 0.72rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      background: var(--accent-glow);
+      color: var(--accent);
+    }
+    .source-badge.advisory { background: var(--danger-bg); color: var(--danger); }
+    .card-title { font-size: 1.05rem; font-weight: 600; margin: 0 0 10px 0; color: var(--text-primary); }
+    .card-summary { font-size: 0.88rem; color: var(--text-secondary); margin: 0 0 14px 0; flex: 1; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+    .cve-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      background: var(--warning-bg);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .sidebar { display: flex; flex-direction: column; gap: 20px; }
+    .widget {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .widget-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin: 0 0 14px 0;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .trend-list { display: flex; flex-direction: column; gap: 8px; }
+    .trend-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #090d16;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .trend-item:hover { border-color: var(--accent); }
+    .trend-count {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      background: var(--border);
+      padding: 2px 7px;
+      border-radius: 99px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--bg-card);
+      border: 1px solid var(--border-accent);
+      border-radius: 14px;
+      max-width: 640px;
+      width: 100%;
+      padding: 26px;
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: var(--border);
+      border: none;
+      color: #fff;
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .btn-primary {
+      display: inline-block;
+      margin-top: 18px;
+      background: var(--accent);
+      color: #090d16;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="pulse-dot"></div>
+        Threat<span>Pulse</span>
+      </div>
+      <div class="controls">
+        <input type="search" id="searchInput" placeholder="Search CVEs, malware, vendors..." oninput="applyFilters()">
+        <select id="sourceSelect" onchange="applyFilters()">
+          <option value="all">All Sources</option>
+        </select>
+        <div class="tab-group">
+          <button class="tab-btn active" onclick="setType('all', this)">All</button>
+          <button class="tab-btn" onclick="setType('advisory', this)">CISA KEV</button>
+          <button class="tab-btn" onclick="setType('news', this)">News</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-label">Tracked Intel Items</div>
+        <div class="stat-val" id="statTotal">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">CISA Known Exploited</div>
+        <div class="stat-val" style="color: var(--danger);" id="statCisa">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Unique CVEs Mentioned</div>
+        <div class="stat-val" style="color: var(--warning);" id="statCves">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Active Feeds</div>
+        <div class="stat-val" style="color: var(--accent);" id="statSources">0</div>
+      </div>
+    </section>
+
+    <div class="layout-grid">
+      <div>
+        <div id="heroSlot"></div>
+        <div class="cards-grid" id="feedGrid">Loading threat intelligence...</div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="widget">
+          <h3 class="widget-title">Trending CVEs</h3>
+          <div class="trend-list" id="cveTrends"></div>
+        </div>
+        <div class="widget">
+          <h3 class="widget-title">Trending Threat Threads</h3>
+          <div class="trend-list" id="topicTrends"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    let allItems = [];
+    let filteredItems = [];
+    let activeType = 'all';
+
+    async function init() {
+      try {
+        const res = await fetch('blog_feed.json?t=' + Date.now());
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        allItems = await res.json();
+        populateSources();
+        updateStats();
+        buildTrends();
+        applyFilters();
+      } catch (e) {
+        document.getElementById('feedGrid').innerHTML =
+          '<p style="color: var(--danger);">Error loading blog_feed.json: ' + e.message + '</p>';
+      }
+    }
+
+    function populateSources() {
+      const select = document.getElementById('sourceSelect');
+      const sources = [...new Set(allItems.map(i => i.source))].sort();
+      sources.forEach(src => {
+        const opt = document.createElement('option');
+        opt.value = src;
+        opt.textContent = src;
+        select.appendChild(opt);
+      });
+    }
+
+    function updateStats() {
+      document.getElementById('statTotal').textContent = allItems.length;
+      document.getElementById('statCisa').textContent = allItems.filter(i => i.type === 'advisory').length;
+      const uniqueCves = new Set(allItems.flatMap(i => i.cves || []));
+      document.getElementById('statCves').textContent = uniqueCves.size;
+      document.getElementById('statSources').textContent = new Set(allItems.map(i => i.source)).size;
+    }
+
+    function buildTrends() {
+      const cveCounts = {};
+      allItems.forEach(item => {
+        (item.cves || []).forEach(cve => cveCounts[cve] = (cveCounts[cve] || 0) + 1);
+      });
+      const topCves = Object.entries(cveCounts).sort((a, b) => b[1] - a[1]).slice(0, 6);
+      const cveContainer = document.getElementById('cveTrends');
+      cveContainer.innerHTML = topCves.length
+        ? topCves.map(([cve, count]) => `
+            <div class="trend-item" onclick="quickSearch('${cve}')">
+              <span style="font-family: 'JetBrains Mono', monospace; color: var(--warning);">${cve}</span>
+              <span class="trend-count">${count}</span>
+            </div>`).join('')
+        : '<div style="color: var(--text-secondary); font-size: 0.85rem;">No CVEs tracked yet.</div>';
+
+      const keywords = ['Ransomware', 'Zero-Day', 'Malware', 'Chrome', 'Phishing', 'AI', 'Linux', 'Windows'];
+      const topicCounts = keywords.map(kw => {
+        const count = allItems.filter(i => (i.title + ' ' + i.summary).toLowerCase().includes(kw.toLowerCase())).length;
+        return { kw, count };
+      }).filter(t => t.count > 0).sort((a, b) => b.count - a.count);
+
+      document.getElementById('topicTrends').innerHTML = topicCounts.map(t => `
+        <div class="trend-item" onclick="quickSearch('${t.kw}')">
+          <span>#${t.kw}</span>
+          <span class="trend-count">${t.count}</span>
+        </div>`).join('');
+    }
+
+    function quickSearch(term) {
+      document.getElementById('searchInput').value = term;
+      applyFilters();
+    }
+
+    function setType(type, btn) {
+      activeType = type;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const query = document.getElementById('searchInput').value.toLowerCase().trim();
+      const source = document.getElementById('sourceSelect').value;
+
+      filteredItems = allItems.filter(item => {
+        const matchesType = activeType === 'all' || item.type === activeType;
+        const matchesSource = source === 'all' || item.source === source;
+        const text = `${item.title} ${item.summary} ${(item.cves || []).join(' ')}`.toLowerCase();
+        const matchesQuery = !query || text.includes(query);
+        return matchesType && matchesSource && matchesQuery;
+      });
+
+      renderFeed(filteredItems);
+    }
+
+    function renderFeed(items) {
+      const heroSlot = document.getElementById('heroSlot');
+      const grid = document.getElementById('feedGrid');
+
+      if (!items.length) {
+        heroSlot.innerHTML = '';
+        grid.innerHTML = '<p style="color: var(--text-secondary);">No matching threat reports found.</p>';
+        return;
+      }
+
+      const lead = items[0];
+      heroSlot.innerHTML = `
+        <article class="hero-card ${lead.image ? '' : 'no-img'}" onclick="openModalByIndex(0)">
+          <div class="hero-body">
+            <div class="meta-row">
+              <span class="source-badge ${lead.type}">Featured • ${lead.source}</span>
+              <span>${formatDate(lead.published || lead.fetched_at)}</span>
+            </div>
+            <h2 class="hero-title">${lead.title}</h2>
+            <p class="card-summary">${lead.summary}</p>
+            <div class="tag-row">
+              ${(lead.cves || []).map(c => `<span class="cve-pill">${c}</span>`).join('')}
+            </div>
+          </div>
+          ${lead.image ? `<img class="hero-img" src="${lead.image}" alt="" onerror="this.style.display='none'">` : ''}
+        </article>`;
+
+      grid.innerHTML = items.slice(1).map((item, idx) => `
+        <article class="card" onclick="openModalByIndex(${idx + 1})">
+          ${item.image ? `<img class="card-thumb" src="${item.image}" alt="" onerror="this.style.display='none'">` : ''}
+          <div class="card-content">
+            <div class="meta-row">
+              <span class="source-badge ${item.type}">${item.source}</span>
+              <span>${formatDate(item.published || item.fetched_at)}</span>
+            </div>
+            <h3 class="card-title">${item.title}</h3>
+            <p class="card-summary">${item.summary}</p>
+            <div class="tag-row">
+              ${(item.cves || []).map(c => `<span class="cve-pill">${c}</span>`).join('')}
+            </div>
+          </div>
+        </article>`).join('');
+    }
+
+    function formatDate(dateStr) {
+      const d = new Date(dateStr);
+      return isNaN(d) ? dateStr : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+    }
+
+    function openModalByIndex(index) {
+      const item = filteredItems[index];
+      if (!item) return;
+      document.getElementById('modalBody').innerHTML = `
+        <span class="source-badge ${item.type}">${item.source}</span>
+        <h2 style="margin: 12px 0;">${item.title}</h2>
+        <p style="color: var(--text-secondary); font-size: 0.85rem;">Published: ${formatDate(item.published || item.fetched_at)}</p>
+        ${item.due_date ? `<p style="color: var(--danger); font-weight: 600;">CISA Remediation Due Date: ${item.due_date}</p>` : ''}
+        <p style="line-height: 1.65; margin-top: 14px;">${item.summary}</p>
+        <div class="tag-row" style="margin-top: 14px;">
+          ${(item.cves || []).map(c => `<span class="cve-pill">${c}</span>`).join('')}
+        </div>
+        <a class="btn-primary" href="${item.url}" target="_blank" rel="noopener">Read Full Source Report ↗</a>
+      `;
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.remove('open');
+    }
+
+    init();
+  </script>
+</body>
+</html>
