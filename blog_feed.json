@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "image": null,
+    "cves": [],
+    "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+    "fetched_at": "2026-12-05T15:39:15.740504+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "summary": "",
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "image": null,
+    "cves": [],
+    "published": "Sat, 05 Dec 2026 09:10:19 -0500",
+    "fetched_at": "2026-12-05T15:39:15.740537+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while...",
+    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
+    "cves": [],
+    "published": "Sat, 05 Dec 2026 16:46:48 +0530",
+    "fetched_at": "2026-12-05T15:39:15.894840+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
+    "cves": [],
+    "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+    "fetched_at": "2026-12-05T15:39:15.894888+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The...",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+    "cves": [],
+    "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+    "fetched_at": "2026-12-05T15:39:15.894923+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog,...",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
+    "cves": [],
+    "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+    "fetched_at": "2026-12-05T15:39:15.894956+00:00"
+  },
+  {
     "id": "CVE-2026-139934",
     "type": "advisory",
     "source": "CISA KEV",
