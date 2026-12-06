@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
+    "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 06 Dec 2026 16:27:55 -0500",
+    "fetched_at": "2026-12-06T21:53:41.693084+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 06 Dec 2026 16:01:30 -0500",
+    "fetched_at": "2026-12-06T21:53:41.693120+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
+    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 06 Dec 2026 13:36:49 -0500",
+    "fetched_at": "2026-12-06T21:53:41.693141+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 06 Dec 2026 12:23:14 -0500",
+    "fetched_at": "2026-12-06T21:53:41.693163+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 06 Dec 2026 10:13:25 -0500",
+    "fetched_at": "2026-12-06T21:53:41.693180+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33578",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+    "summary": "A new major Wireshark version was released: version 5.&#xd;",
+    "url": "https://isc.sans.edu/diary/rss/33578",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 06 Dec 2026 21:21:01 GMT",
+    "fetched_at": "2026-12-06T21:53:42.642526+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
     "type": "news",
     "source": "BleepingComputer",
