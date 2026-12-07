@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://isc.sans.edu/diary/rss/33580",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+    "summary": "",
+    "url": "https://isc.sans.edu/diary/rss/33580",
+    "image": null,
+    "cves": [],
+    "published": "Mon, 07 Dec 2026 02:15:11 GMT",
+    "fetched_at": "2026-12-07T03:31:11.282445+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
     "type": "news",
     "source": "BleepingComputer",
