@@ -1,5 +1,290 @@
 [
   {
+    "id": "CVE-2026-23871",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+    "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+    "image": null,
+    "cves": [
+      "CVE-2026-23871"
+    ],
+    "vendor": "Meta Platforms",
+    "due_date": "2026-12-23",
+    "published": "2026-12-09",
+    "fetched_at": "2026-12-10T06:54:02.273813+00:00"
+  },
+  {
+    "id": "CVE-2026-52910",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+    "image": null,
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "vendor": "Linux",
+    "due_date": "2026-12-12",
+    "published": "2026-12-09",
+    "fetched_at": "2026-12-10T06:54:02.273851+00:00"
+  },
+  {
+    "id": "CVE-2026-142748",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability",
+    "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+    "image": null,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendor": "Microsoft",
+    "due_date": "2026-12-12",
+    "published": "2026-12-09",
+    "fetched_at": "2026-12-10T06:54:02.273856+00:00"
+  },
+  {
+    "id": "CVE-2026-145717",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+    "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+    "image": null,
+    "cves": [
+      "CVE-2026-145717"
+    ],
+    "vendor": "F5",
+    "due_date": "2026-12-12",
+    "published": "2026-12-09",
+    "fetched_at": "2026-12-10T06:54:02.273860+00:00"
+  },
+  {
+    "id": "CVE-2026-144435",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+    "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+    "image": null,
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "vendor": "F5",
+    "due_date": "2026-12-23",
+    "published": "2026-12-09",
+    "fetched_at": "2026-12-10T06:54:02.273866+00:00"
+  },
+  {
+    "id": "CVE-2026-131530",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+    "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+    "image": null,
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "vendor": "Cisco",
+    "due_date": "2026-12-12",
+    "published": "2026-12-09",
+    "fetched_at": "2026-12-10T06:54:02.273870+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 18:05:10 -0500",
+    "fetched_at": "2026-12-10T06:53:58.142952+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.",
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 15:57:15 -0500",
+    "fetched_at": "2026-12-10T06:53:58.142983+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+    "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 15:11:08 -0500",
+    "fetched_at": "2026-12-10T06:53:58.143002+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+    "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s1600/cisco-email.jpg",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "published": "Thu, 10 Dec 2026 11:50:08 +0530",
+    "fetched_at": "2026-12-10T06:53:58.415564+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker...",
+    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg",
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 22:58:54 +0530",
+    "fetched_at": "2026-12-10T06:53:58.415597+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+    "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt820c354d5ca573ee/6b19ca54fa3103a339eb80f2/webservers-primeimages-Getty-2273302968.jpg?width=720&quality=80&disable=upscale",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "published": "Wed, 09 Dec 2026 22:52:05 GMT",
+    "fetched_at": "2026-12-10T06:53:58.910110+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 21:14:07 GMT",
+    "fetched_at": "2026-12-10T06:53:58.910138+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+    "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef09da4381758fc0/6b1959446aff0b4affc02b37/rogue_AO_bot_Chris_Light_Alamy.png?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 16:58:35 GMT",
+    "fetched_at": "2026-12-10T06:53:58.910153+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33594",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+    "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd;",
+    "url": "https://isc.sans.edu/diary/rss/33594",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 18:12:08 GMT",
+    "fetched_at": "2026-12-10T06:53:59.106073+00:00"
+  },
+  {
+    "id": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+    "type": "news",
+    "source": "The Record",
+    "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+    "summary": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
+    "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+    "image": "http://cms.therecord.media/uploads/supreme_court_juliana_uribbe_unsplash_85b4cf2dad.jpg",
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 21:32:00 GMT",
+    "fetched_at": "2026-12-10T06:53:59.224294+00:00"
+  },
+  {
+    "id": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+    "type": "news",
+    "source": "The Record",
+    "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+    "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+    "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+    "image": "http://cms.therecord.media/uploads/Microsoft_2e121dcbbb.jpg",
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 19:51:56 GMT",
+    "fetched_at": "2026-12-10T06:53:59.224320+00:00"
+  },
+  {
+    "id": "https://therecord.media/texas-bank-cyberattack-ransomware",
+    "type": "news",
+    "source": "The Record",
+    "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+    "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+    "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+    "image": "http://cms.therecord.media/uploads/cash_f097a2d770.jpg",
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 17:30:00 GMT",
+    "fetched_at": "2026-12-10T06:53:59.224336+00:00"
+  },
+  {
+    "id": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "type": "news",
+    "source": "Palo Alto Unit 42",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited...",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/06_Vulnerabilities_1920x900-6.jpg",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "published": "Wed, 09 Dec 2026 22:30:29 +0000",
+    "fetched_at": "2026-12-10T06:53:59.581498+00:00"
+  },
+  {
+    "id": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+    "type": "news",
+    "source": "Palo Alto Unit 42",
+    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+    "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .",
+    "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Myth-Busting_Category_1505x922-1.jpg",
+    "cves": [],
+    "published": "Wed, 09 Dec 2026 17:40:58 +0000",
+    "fetched_at": "2026-12-10T06:53:59.581526+00:00"
+  },
+  {
+    "id": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+    "type": "news",
+    "source": "Cisco Talos",
+    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+    "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026.&#xa0; CVE-2026-142748 , dubbed &#x201c;NemesIIS&#x201d; is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET...",
+    "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+    "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_advisory.png",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "published": "Thu, 10 Dec 2026 00:22:19 GMT",
+    "fetched_at": "2026-12-10T06:54:02.040566+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
     "type": "news",
     "source": "BleepingComputer",
