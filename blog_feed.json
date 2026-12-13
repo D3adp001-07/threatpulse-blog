@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber...",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
+    "cves": [],
+    "published": "Sun, 13 Dec 2026 11:44:43 +0530",
+    "fetched_at": "2026-12-13T13:36:45.289566+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
     "type": "news",
     "source": "BleepingComputer",
