@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 13 Dec 2026 10:26:13 -0500",
+    "fetched_at": "2026-12-14T05:06:37.451065+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33620",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+    "summary": "",
+    "url": "https://isc.sans.edu/diary/rss/33620",
+    "image": null,
+    "cves": [],
+    "published": "Mon, 14 Dec 2026 02:00:02 GMT",
+    "fetched_at": "2026-12-14T05:06:38.265370+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33618",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+    "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these...",
+    "url": "https://isc.sans.edu/diary/rss/33618",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 13 Dec 2026 15:02:32 GMT",
+    "fetched_at": "2026-12-14T05:06:38.265403+00:00"
+  },
+  {
     "id": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
     "type": "news",
     "source": "The Hacker News",
