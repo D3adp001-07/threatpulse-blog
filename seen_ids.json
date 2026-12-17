@@ -488,5 +488,10 @@
   "https://therecord.media/canada-alberta-cyberattack-data",
   "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
   "CVE-2026-151754",
-  "CVE-2026-154269"
+  "CVE-2026-154269",
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+  "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+  "CVE-2026-133146"
 ]

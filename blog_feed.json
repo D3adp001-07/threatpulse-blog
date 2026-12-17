@@ -1,5 +1,69 @@
 [
   {
+    "id": "CVE-2026-133146",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+    "image": null,
+    "cves": [
+      "CVE-2026-133146"
+    ],
+    "vendor": "Ping Identity",
+    "due_date": "2026-12-20",
+    "published": "2026-12-17",
+    "fetched_at": "2026-12-17T23:38:57.094274+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "image": null,
+    "cves": [],
+    "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+    "fetched_at": "2026-12-17T23:38:52.807512+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran...",
+    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 01:18:21 +0530",
+    "fetched_at": "2026-12-17T23:38:52.945410+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+    "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Thu, 17 Dec 2026 22:35:32 GMT",
+    "fetched_at": "2026-12-17T23:38:53.468319+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+    "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Thu, 17 Dec 2026 21:30:07 GMT",
+    "fetched_at": "2026-12-17T23:38:53.468350+00:00"
+  },
+  {
     "id": "CVE-2026-151754",
     "type": "advisory",
     "source": "CISA KEV",
