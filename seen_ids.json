@@ -474,5 +474,19 @@
   "https://therecord.media/google-ai-overview-ftc",
   "https://therecord.media/belarus-silver-fox-china-malware",
   "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-  "https://therecord.media/germany-android-malware-infection"
+  "https://therecord.media/germany-android-malware-infection",
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+  "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "https://therecord.media/canada-alberta-cyberattack-data",
+  "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+  "CVE-2026-151754",
+  "CVE-2026-154269"
 ]
