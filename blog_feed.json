@@ -1,5 +1,67 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 16 Dec 2026 20:34:34 -0500",
+    "fetched_at": "2026-12-17T07:19:31.643879+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed...",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+    "cves": [],
+    "published": "Thu, 17 Dec 2026 12:44:15 +0530",
+    "fetched_at": "2026-12-17T07:19:32.027650+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "published": "Thu, 17 Dec 2026 10:46:22 +0530",
+    "fetched_at": "2026-12-17T07:19:32.027698+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+    "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Thu, 17 Dec 2026 06:00:00 GMT",
+    "fetched_at": "2026-12-17T07:19:32.452966+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33634",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+    "summary": "",
+    "url": "https://isc.sans.edu/diary/rss/33634",
+    "image": null,
+    "cves": [],
+    "published": "Thu, 17 Dec 2026 02:55:12 GMT",
+    "fetched_at": "2026-12-17T07:19:32.763854+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
     "type": "news",
     "source": "BleepingComputer",
