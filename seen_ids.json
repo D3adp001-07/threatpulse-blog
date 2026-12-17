@@ -435,5 +435,20 @@
   "CVE-2026-41225",
   "CVE-2025-54249",
   "CVE-2025-4576",
-  "CVE-2025-4123"
+  "CVE-2025-4123",
+  "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+  "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+  "https://therecord.media/warner-senate-intelligence-ai",
+  "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+  "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+  "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+  "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
 ]
