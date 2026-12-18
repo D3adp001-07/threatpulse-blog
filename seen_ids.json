@@ -493,5 +493,7 @@
   "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
   "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
   "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-  "CVE-2026-133146"
+  "CVE-2026-133146",
+  "https://isc.sans.edu/diary/rss/33640",
+  "https://isc.sans.edu/diary/rss/33636"
 ]

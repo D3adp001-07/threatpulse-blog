@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://isc.sans.edu/diary/rss/33640",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+    "summary": "",
+    "url": "https://isc.sans.edu/diary/rss/33640",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 03:05:10 GMT",
+    "fetched_at": "2026-12-18T05:25:58.777990+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33636",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+    "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse...",
+    "url": "https://isc.sans.edu/diary/rss/33636",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 01:04:20 GMT",
+    "fetched_at": "2026-12-18T05:25:58.778054+00:00"
+  },
+  {
     "id": "CVE-2026-133146",
     "type": "advisory",
     "source": "CISA KEV",
