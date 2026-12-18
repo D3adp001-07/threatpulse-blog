@@ -1,5 +1,127 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to...",
+    "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 10:00:10 -0500",
+    "fetched_at": "2026-12-18T18:08:24.714770+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that...",
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+    "fetched_at": "2026-12-18T18:08:24.875677+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+    "fetched_at": "2026-12-18T18:08:24.875724+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+    "summary": "If your team can't report time to ownership, you need to build that metric.",
+    "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltccae1f4c0bc1f07b/6b243519400993209595ae8a/key_-_vijaya_5712_-_Getty-154366584.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 15:00:00 GMT",
+    "fetched_at": "2026-12-18T18:08:25.909139+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+    "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 14:00:00 GMT",
+    "fetched_at": "2026-12-18T18:08:25.909177+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+    "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Thu, 17 Dec 2026 22:55:02 GMT",
+    "fetched_at": "2026-12-18T18:08:25.909201+00:00"
+  },
+  {
+    "id": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "type": "news",
+    "source": "The Record",
+    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+    "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "image": "http://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
+    "cves": [
+      "CVE-2017-10271"
+    ],
+    "published": "Fri, 18 Dec 2026 15:22:00 GMT",
+    "fetched_at": "2026-12-18T18:08:26.489739+00:00"
+  },
+  {
+    "id": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+    "type": "news",
+    "source": "The Record",
+    "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+    "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+    "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+    "image": "http://cms.therecord.media/uploads/orlen_gas_station_pexels_merwak_raw_29e9335c01.jpg",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 15:21:00 GMT",
+    "fetched_at": "2026-12-18T18:08:26.489782+00:00"
+  },
+  {
+    "id": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+    "type": "news",
+    "source": "The Record",
+    "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+    "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers”...",
+    "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+    "image": "http://cms.therecord.media/uploads/david_trinks_Vvh_9ooe_EZ_0_unsplash_b2cf67bd03.jpg",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 14:20:00 GMT",
+    "fetched_at": "2026-12-18T18:08:26.489814+00:00"
+  },
+  {
+    "id": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "type": "news",
+    "source": "Palo Alto Unit 42",
+    "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first...",
+    "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Cloud_cybersecurity_research_Overview_1920x900-4.jpg",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 15:00:21 +0000",
+    "fetched_at": "2026-12-18T18:08:26.747195+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
     "type": "news",
     "source": "BleepingComputer",
