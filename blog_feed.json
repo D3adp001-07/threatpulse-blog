@@ -1,5 +1,249 @@
 [
   {
+    "id": "CVE-2026-152070",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability",
+    "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+    "image": null,
+    "cves": [
+      "CVE-2026-152070"
+    ],
+    "vendor": "Acronis",
+    "due_date": "2027-01-01",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943703+00:00"
+  },
+  {
+    "id": "CVE-2026-152079",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability",
+    "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+    "image": null,
+    "cves": [
+      "CVE-2026-152079"
+    ],
+    "vendor": "Acronis",
+    "due_date": "2027-01-01",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943723+00:00"
+  },
+  {
+    "id": "CVE-2026-146888",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-146888: Mitel MiCollab OS Command Injection Vulnerability",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+    "image": null,
+    "cves": [
+      "CVE-2026-146888"
+    ],
+    "vendor": "Mitel",
+    "due_date": "2026-12-21",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943729+00:00"
+  },
+  {
+    "id": "CVE-2026-146879",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+    "image": null,
+    "cves": [
+      "CVE-2026-146879"
+    ],
+    "vendor": "Mitel",
+    "due_date": "2026-12-21",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943734+00:00"
+  },
+  {
+    "id": "CVE-2026-146868",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+    "image": null,
+    "cves": [
+      "CVE-2026-146868"
+    ],
+    "vendor": "Mitel",
+    "due_date": "2026-12-21",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943741+00:00"
+  },
+  {
+    "id": "CVE-2026-146859",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-146859: Mitel MiCollab OS Command Injection Vulnerability",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+    "image": null,
+    "cves": [
+      "CVE-2026-146859"
+    ],
+    "vendor": "Mitel",
+    "due_date": "2026-12-21",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943747+00:00"
+  },
+  {
+    "id": "CVE-2026-146857",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-146857: Mitel MiCollab SQL Injection Vulnerability",
+    "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+    "image": null,
+    "cves": [
+      "CVE-2026-146857"
+    ],
+    "vendor": "Mitel",
+    "due_date": "2026-12-21",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943752+00:00"
+  },
+  {
+    "id": "CVE-2026-155117",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-155117: Mitel MiCollab Untrusted Search Path Vulnerability",
+    "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+    "image": null,
+    "cves": [
+      "CVE-2026-155117"
+    ],
+    "vendor": "Mitel",
+    "due_date": "2026-12-21",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943761+00:00"
+  },
+  {
+    "id": "CVE-2026-155111",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-155111: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+    "image": null,
+    "cves": [
+      "CVE-2026-155111"
+    ],
+    "vendor": "Mitel",
+    "due_date": "2026-12-21",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943767+00:00"
+  },
+  {
+    "id": "CVE-2026-155112",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-155112: Mitel MiCollab OS Command Injection Vulnerability",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+    "image": null,
+    "cves": [
+      "CVE-2026-155112"
+    ],
+    "vendor": "Mitel",
+    "due_date": "2026-12-21",
+    "published": "2026-12-18",
+    "fetched_at": "2026-12-18T22:00:31.943772+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 16:11:31 -0500",
+    "fetched_at": "2026-12-18T22:00:20.762436+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.",
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 15:12:09 -0500",
+    "fetched_at": "2026-12-18T22:00:20.762470+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked.",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 14:54:51 -0500",
+    "fetched_at": "2026-12-18T22:00:20.762491+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 21:36:22 GMT",
+    "fetched_at": "2026-12-18T22:00:27.324350+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+    "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+    "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 18:38:26 GMT",
+    "fetched_at": "2026-12-18T22:00:27.324393+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+    "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Thu, 17 Dec 2026 22:55:02 GMT",
+    "fetched_at": "2026-12-18T22:00:27.324420+00:00"
+  },
+  {
+    "id": "https://therecord.media/italy-social-media-ban-children",
+    "type": "news",
+    "source": "The Record",
+    "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+    "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+    "url": "https://therecord.media/italy-social-media-ban-children",
+    "image": "http://cms.therecord.media/uploads/Montecitorio_from_above_01_a74428dd13.jpg",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 18:32:00 GMT",
+    "fetched_at": "2026-12-18T22:00:27.701774+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
     "type": "news",
     "source": "BleepingComputer",

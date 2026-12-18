@@ -522,5 +522,22 @@
   "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
   "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
   "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-  "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+  "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "https://therecord.media/italy-social-media-ban-children",
+  "CVE-2026-152070",
+  "CVE-2026-152079",
+  "CVE-2026-146888",
+  "CVE-2026-146879",
+  "CVE-2026-146868",
+  "CVE-2026-146859",
+  "CVE-2026-146857",
+  "CVE-2026-155117",
+  "CVE-2026-155111",
+  "CVE-2026-155112"
 ]
