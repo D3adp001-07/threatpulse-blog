@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.",
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 17:41:27 -0500",
+    "fetched_at": "2026-12-19T01:19:52.582891+00:00"
+  },
+  {
     "id": "CVE-2026-152070",
     "type": "advisory",
     "source": "CISA KEV",
