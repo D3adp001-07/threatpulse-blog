@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 20 Dec 2026 10:26:44 -0500",
+    "fetched_at": "2026-12-20T18:24:44.470503+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+    "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Fri, 18 Dec 2026 20:11:56 GMT",
+    "fetched_at": "2026-12-20T18:24:45.990150+00:00"
+  },
+  {
+    "id": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "type": "news",
+    "source": "The Record",
+    "title": "Senate approves FISA renewal, sending it to Trump",
+    "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "image": "http://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg",
+    "cves": [],
+    "published": "Sun, 20 Dec 2026 16:43:00 GMT",
+    "fetched_at": "2026-12-20T18:24:46.455148+00:00"
+  },
+  {
+    "id": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "type": "news",
+    "source": "The Record",
+    "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+    "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+    "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "image": "http://cms.therecord.media/uploads/kirsten_davies_billington_2026_aab4faaf40.jpg",
+    "cves": [],
+    "published": "Sun, 20 Dec 2026 16:22:00 GMT",
+    "fetched_at": "2026-12-20T18:24:46.455191+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
     "type": "news",
     "source": "BleepingComputer",
