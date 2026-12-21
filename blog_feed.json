@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://isc.sans.edu/diary/rss/33642",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+    "summary": "",
+    "url": "https://isc.sans.edu/diary/rss/33642",
+    "image": null,
+    "cves": [],
+    "published": "Mon, 21 Dec 2026 02:05:17 GMT",
+    "fetched_at": "2026-12-21T02:07:50.150924+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
     "type": "news",
     "source": "BleepingComputer",
