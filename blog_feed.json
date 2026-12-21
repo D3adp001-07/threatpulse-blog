@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication...",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 20 Dec 2026 22:53:54 -0500",
+    "fetched_at": "2026-12-21T08:56:27.375717+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of...",
+    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg",
+    "cves": [],
+    "published": "Mon, 21 Dec 2026 12:57:23 +0530",
+    "fetched_at": "2026-12-21T08:56:27.605448+00:00"
+  },
+  {
     "id": "https://isc.sans.edu/diary/rss/33642",
     "type": "news",
     "source": "SANS ISC",
