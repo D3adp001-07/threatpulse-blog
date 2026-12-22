@@ -1,5 +1,133 @@
 [
   {
+    "id": "CVE-2026-138442",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+    "image": null,
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "vendor": "ServiceNow",
+    "due_date": "2026-12-25",
+    "published": "2026-12-22",
+    "fetched_at": "2026-12-22T21:59:12.634066+00:00"
+  },
+  {
+    "id": "CVE-2026-145459",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-145459: Apple iOS and iPadOS SQL Injection Vulnerability",
+    "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+    "image": null,
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "vendor": "Apple",
+    "due_date": "2026-12-25",
+    "published": "2026-12-22",
+    "fetched_at": "2026-12-22T21:59:12.634087+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "image": null,
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 16:25:12 -0500",
+    "fetched_at": "2026-12-22T21:59:07.952624+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "German police investigate teen behind AI-built Prime Market drug platform",
+    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
+    "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+    "image": null,
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 13:50:58 -0500",
+    "fetched_at": "2026-12-22T21:59:07.952654+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday....",
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 23:12:41 +0530",
+    "fetched_at": "2026-12-22T21:59:08.203205+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The...",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 23:01:20 +0530",
+    "fetched_at": "2026-12-22T21:59:08.203238+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+    "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+    "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 19:22:06 GMT",
+    "fetched_at": "2026-12-22T21:59:08.783509+00:00"
+  },
+  {
+    "id": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+    "type": "news",
+    "source": "The Record",
+    "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+    "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+    "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+    "image": "http://cms.therecord.media/uploads/guitars_1295e766f5.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 18:51:00 GMT",
+    "fetched_at": "2026-12-22T21:59:09.170831+00:00"
+  },
+  {
+    "id": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+    "type": "news",
+    "source": "The Record",
+    "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+    "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+    "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+    "image": "http://cms.therecord.media/uploads/oberon_copeland_veryinformed_com_T_Wc_T7g_G59js_unsplash_924e6c630a.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 18:14:00 GMT",
+    "fetched_at": "2026-12-22T21:59:09.170862+00:00"
+  },
+  {
+    "id": "https://therecord.media/uk-labor-party-data-breach",
+    "type": "news",
+    "source": "The Record",
+    "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+    "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+    "url": "https://therecord.media/uk-labor-party-data-breach",
+    "image": "http://cms.therecord.media/uploads/uk_labour_party_logo_98e248cfa5.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 17:39:00 GMT",
+    "fetched_at": "2026-12-22T21:59:09.170882+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
     "type": "news",
     "source": "BleepingComputer",
