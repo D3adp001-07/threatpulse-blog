@@ -1,5 +1,79 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy...",
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 13:03:08 +0530",
+    "fetched_at": "2026-12-22T08:55:57.300053+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary...",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "published": "Tue, 22 Dec 2026 08:09:40 +0530",
+    "fetched_at": "2026-12-22T08:55:57.300095+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the...",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 07:58:11 +0530",
+    "fetched_at": "2026-12-22T08:55:57.300121+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical...",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 07:56:28 +0530",
+    "fetched_at": "2026-12-22T08:55:57.300142+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33648",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+    "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to...",
+    "url": "https://isc.sans.edu/diary/rss/33648",
+    "image": null,
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 06:48:16 GMT",
+    "fetched_at": "2026-12-22T08:55:59.014681+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33646",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+    "summary": "",
+    "url": "https://isc.sans.edu/diary/rss/33646",
+    "image": null,
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 02:00:02 GMT",
+    "fetched_at": "2026-12-22T08:55:59.014710+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
     "type": "news",
     "source": "BleepingComputer",
