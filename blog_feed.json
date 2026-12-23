@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+    "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "image": null,
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 17:32:06 -0500",
+    "fetched_at": "2026-12-23T02:22:40.769344+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+    "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 22:27:55 GMT",
+    "fetched_at": "2026-12-23T02:22:41.666421+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33652",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+    "summary": "",
+    "url": "https://isc.sans.edu/diary/rss/33652",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 23 Dec 2026 02:00:02 GMT",
+    "fetched_at": "2026-12-23T02:22:41.847942+00:00"
+  },
+  {
+    "id": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+    "type": "news",
+    "source": "Palo Alto Unit 42",
+    "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+    "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127...",
+    "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Listicle_Category_1505x922-1.jpg",
+    "cves": [],
+    "published": "Tue, 22 Dec 2026 23:00:48 +0000",
+    "fetched_at": "2026-12-23T02:22:42.412160+00:00"
+  },
+  {
     "id": "CVE-2026-138442",
     "type": "advisory",
     "source": "CISA KEV",
