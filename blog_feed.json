@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.",
+    "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 23 Dec 2026 03:30:49 -0500",
+    "fetched_at": "2026-12-23T10:03:25.505285+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand...",
+    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
+    "cves": [],
+    "published": "Wed, 23 Dec 2026 13:51:46 +0530",
+    "fetched_at": "2026-12-23T10:03:25.799742+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen...",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
+    "cves": [],
+    "published": "Wed, 23 Dec 2026 13:36:55 +0530",
+    "fetched_at": "2026-12-23T10:03:25.799787+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33650",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+    "summary": "Wireshark has a new feature: process metadata capture.&#xd;",
+    "url": "https://isc.sans.edu/diary/rss/33650",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 23 Dec 2026 08:24:03 GMT",
+    "fetched_at": "2026-12-23T10:03:26.656257+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
     "type": "news",
     "source": "BleepingComputer",
