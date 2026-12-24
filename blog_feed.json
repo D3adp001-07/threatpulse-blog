@@ -1,5 +1,91 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "image": null,
+    "cves": [],
+    "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+    "fetched_at": "2026-12-24T11:29:42.804648+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "image": null,
+    "cves": [],
+    "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+    "fetched_at": "2026-12-24T11:29:42.804677+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40...",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+    "cves": [],
+    "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+    "fetched_at": "2026-12-24T11:29:43.125428+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An...",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+    "fetched_at": "2026-12-24T11:29:43.125461+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm...",
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
+    "cves": [],
+    "published": "Thu, 24 Dec 2026 12:02:03 +0530",
+    "fetched_at": "2026-12-24T11:29:43.125486+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation....",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
+    "cves": [],
+    "published": "Thu, 24 Dec 2026 11:18:28 +0530",
+    "fetched_at": "2026-12-24T11:29:43.125508+00:00"
+  },
+  {
+    "id": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "type": "news",
+    "source": "The Record",
+    "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+    "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+    "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "image": "http://cms.therecord.media/uploads/Support_Forces_of_Ukraine_soldier_installing_a_Starlink_terminal_1c3952720c.png",
+    "cves": [],
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-24T11:29:44.266921+00:00"
+  },
+  {
     "id": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
     "type": "news",
     "source": "Palo Alto Unit 42",

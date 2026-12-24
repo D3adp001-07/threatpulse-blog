@@ -657,5 +657,12 @@
   "CVE-2026-156441",
   "CVE-2026-125615",
   "CVE-2026-144980",
-  "https://unit42.paloaltonetworks.com/2026-insights-wrapped/"
+  "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
 ]
