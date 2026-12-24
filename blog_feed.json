@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "image": null,
+    "cves": [],
+    "published": "Thu, 24 Dec 2026 15:35:45 -0500",
+    "fetched_at": "2026-12-24T23:27:58.202966+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
     "type": "news",
     "source": "BleepingComputer",
