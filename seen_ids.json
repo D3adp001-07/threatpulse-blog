@@ -656,5 +656,6 @@
   "CVE-2026-156442",
   "CVE-2026-156441",
   "CVE-2026-125615",
-  "CVE-2026-144980"
+  "CVE-2026-144980",
+  "https://unit42.paloaltonetworks.com/2026-insights-wrapped/"
 ]

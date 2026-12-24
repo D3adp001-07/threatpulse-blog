@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+    "type": "news",
+    "source": "Palo Alto Unit 42",
+    "title": "2026 Wrapped: Unit 42 Insights Edition",
+    "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+    "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Opinion_Category_1505x922-1.jpg",
+    "cves": [],
+    "published": "Wed, 23 Dec 2026 23:00:36 +0000",
+    "fetched_at": "2026-12-24T03:16:34.750175+00:00"
+  },
+  {
     "id": "CVE-2026-156442",
     "type": "advisory",
     "source": "CISA KEV",
