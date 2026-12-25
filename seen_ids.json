@@ -681,5 +681,9 @@
   "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
   "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
   "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-  "https://isc.sans.edu/diary/rss/33654"
+  "https://isc.sans.edu/diary/rss/33654",
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
 ]
