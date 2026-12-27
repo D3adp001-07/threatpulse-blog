@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "image": null,
+    "cves": [],
+    "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+    "fetched_at": "2026-12-27T20:42:41.662597+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
     "type": "news",
     "source": "BleepingComputer",
