@@ -699,5 +699,22 @@
   "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
   "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
   "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-  "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+  "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+  "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+  "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+  "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+  "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+  "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+  "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+  "https://therecord.media/coinbase-crypto-theft-cyberattack",
+  "https://therecord.media/france-cyberattack-ransomware-anubis",
+  "https://therecord.media/krakow-poland-cyberattack-outages",
+  "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
 ]
