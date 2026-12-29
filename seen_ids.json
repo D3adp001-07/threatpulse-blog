@@ -716,5 +716,13 @@
   "https://therecord.media/coinbase-crypto-theft-cyberattack",
   "https://therecord.media/france-cyberattack-ransomware-anubis",
   "https://therecord.media/krakow-poland-cyberattack-outages",
-  "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+  "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+  "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+  "https://therecord.media/arizona-cyberattack-university-ai",
+  "CVE-2026-152654",
+  "CVE-2026-139968",
+  "CVE-2026-155261"
 ]
