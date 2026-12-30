@@ -1,5 +1,67 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "image": null,
+    "cves": [],
+    "published": "Tue, 29 Dec 2026 15:36:45 -0500",
+    "fetched_at": "2026-12-30T00:40:01.223687+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "image": null,
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "published": "Tue, 29 Dec 2026 14:17:32 -0500",
+    "fetched_at": "2026-12-30T00:40:01.223725+00:00"
+  },
+  {
+    "id": "https://therecord.media/wyoming-state-government-cyberattacks",
+    "type": "news",
+    "source": "The Record",
+    "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+    "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+    "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+    "image": "http://cms.therecord.media/uploads/pete_alexopoulos_ce5kz0_Ztw_PI_unsplash_786c3fce27.jpg",
+    "cves": [],
+    "published": "Tue, 29 Dec 2026 21:19:00 GMT",
+    "fetched_at": "2026-12-30T00:40:02.282436+00:00"
+  },
+  {
+    "id": "https://therecord.media/playstation-privacy-policy-ai",
+    "type": "news",
+    "source": "The Record",
+    "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+    "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+    "url": "https://therecord.media/playstation-privacy-policy-ai",
+    "image": "http://cms.therecord.media/uploads/Play_Station_64b83dc0e7.jpg",
+    "cves": [],
+    "published": "Tue, 29 Dec 2026 19:45:00 GMT",
+    "fetched_at": "2026-12-30T00:40:02.282468+00:00"
+  },
+  {
+    "id": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "type": "news",
+    "source": "Krebs on Security",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow...",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "image": null,
+    "cves": [],
+    "published": "Tue, 29 Dec 2026 23:17:21 +0000",
+    "fetched_at": "2026-12-30T00:40:02.347800+00:00"
+  },
+  {
     "id": "CVE-2026-161211",
     "type": "advisory",
     "source": "CISA KEV",
