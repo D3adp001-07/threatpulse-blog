@@ -1,5 +1,303 @@
 [
   {
+    "id": "CVE-2026-107105",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+    "image": null,
+    "cves": [
+      "CVE-2026-107105"
+    ],
+    "vendor": "Trellix",
+    "due_date": "2027-01-02",
+    "published": "2026-12-30",
+    "fetched_at": "2026-12-30T16:07:45.476946+00:00"
+  },
+  {
+    "id": "CVE-2026-149566",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+    "image": null,
+    "cves": [
+      "CVE-2026-149566"
+    ],
+    "vendor": "Broadcom",
+    "due_date": "2027-01-02",
+    "published": "2026-12-30",
+    "fetched_at": "2026-12-30T16:07:45.476970+00:00"
+  },
+  {
+    "id": "CVE-2026-13403",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+    "image": null,
+    "cves": [
+      "CVE-2026-13403"
+    ],
+    "vendor": "Trellix",
+    "due_date": "2027-01-02",
+    "published": "2026-12-30",
+    "fetched_at": "2026-12-30T16:07:45.476978+00:00"
+  },
+  {
+    "id": "CVE-2026-107101",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+    "image": null,
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "vendor": "Trellix",
+    "due_date": "2027-01-02",
+    "published": "2026-12-30",
+    "fetched_at": "2026-12-30T16:07:45.476985+00:00"
+  },
+  {
+    "id": "CVE-2026-94182",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability",
+    "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+    "image": null,
+    "cves": [
+      "CVE-2026-94182"
+    ],
+    "vendor": "PaperCut",
+    "due_date": "2027-01-02",
+    "published": "2026-12-30",
+    "fetched_at": "2026-12-30T16:07:45.476991+00:00"
+  },
+  {
+    "id": "CVE-2026-160616",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-160616: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+    "image": null,
+    "cves": [
+      "CVE-2026-160616"
+    ],
+    "vendor": "PaperCut",
+    "due_date": "2027-01-13",
+    "published": "2026-12-30",
+    "fetched_at": "2026-12-30T16:07:45.476999+00:00"
+  },
+  {
+    "id": "CVE-2026-160618",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-160618: PaperCut MF External Control of File Name or Path Vulnerability",
+    "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+    "image": null,
+    "cves": [
+      "CVE-2026-160618"
+    ],
+    "vendor": "PaperCut",
+    "due_date": "2027-01-13",
+    "published": "2026-12-30",
+    "fetched_at": "2026-12-30T16:07:45.477006+00:00"
+  },
+  {
+    "id": "CVE-2026-160619",
+    "type": "advisory",
+    "source": "CISA KEV",
+    "title": "CVE-2026-160619: PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges. Required Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+    "image": null,
+    "cves": [
+      "CVE-2026-160619"
+    ],
+    "vendor": "PaperCut",
+    "due_date": "2027-01-02",
+    "published": "2026-12-30",
+    "fetched_at": "2026-12-30T16:07:45.477016+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 10:26:18 -0500",
+    "fetched_at": "2026-12-30T16:07:41.795981+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 08:58:29 -0500",
+    "fetched_at": "2026-12-30T16:07:41.796020+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Webinar: Why protecting passwords is no longer enough",
+    "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose.",
+    "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 08:10:18 -0500",
+    "fetched_at": "2026-12-30T16:07:41.796041+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.",
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 07:51:52 -0500",
+    "fetched_at": "2026-12-30T16:07:41.796062+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 04:16:32 -0500",
+    "fetched_at": "2026-12-30T16:07:41.796080+00:00"
+  },
+  {
+    "id": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 03:14:11 -0500",
+    "fetched_at": "2026-12-30T16:07:41.796101+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix...",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 20:48:58 +0530",
+    "fetched_at": "2026-12-30T16:07:42.162452+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355...",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+    "cves": [
+      "CVE-2026-162355"
+    ],
+    "published": "Wed, 30 Dec 2026 20:37:26 +0530",
+    "fetched_at": "2026-12-30T16:07:42.162494+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser...",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 17:12:48 +0530",
+    "fetched_at": "2026-12-30T16:07:42.162522+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The...",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 13:27:59 +0530",
+    "fetched_at": "2026-12-30T16:07:42.162547+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+    "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+    "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17358b24801338e1/6b256f308552d0afff29ee2c/africa-and-latin-america-blue-graphic-imageBROKER-shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 14:00:00 GMT",
+    "fetched_at": "2026-12-30T16:07:42.530000+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33662",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+    "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J&#x21;&#xd;",
+    "url": "https://isc.sans.edu/diary/rss/33662",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 15:45:03 GMT",
+    "fetched_at": "2026-12-30T16:07:42.627200+00:00"
+  },
+  {
+    "id": "https://therecord.media/slovakia-cyberattack-government-office",
+    "type": "news",
+    "source": "The Record",
+    "title": "Slovakia confirms cyberattack on government systems",
+    "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+    "url": "https://therecord.media/slovakia-cyberattack-government-office",
+    "image": "http://cms.therecord.media/uploads/Slovakia_Government_Office_8ee0095352.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 13:15:00 GMT",
+    "fetched_at": "2026-12-30T16:07:42.776601+00:00"
+  },
+  {
+    "id": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "type": "news",
+    "source": "The Record",
+    "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+    "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+    "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "image": "http://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 13:00:00 GMT",
+    "fetched_at": "2026-12-30T16:07:42.776635+00:00"
+  },
+  {
     "id": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
     "type": "news",
     "source": "The Hacker News",
