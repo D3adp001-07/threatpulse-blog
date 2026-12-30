@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of...",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+    "fetched_at": "2026-12-30T07:55:24.968830+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own...",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 08:08:42 +0530",
+    "fetched_at": "2026-12-30T07:55:24.968881+00:00"
+  },
+  {
+    "id": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+    "type": "news",
+    "source": "Dark Reading",
+    "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+    "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5c9765566beff374/6b25c03205416f185314b7c7/global1800_NicoElNino_GettyImages.jpg?width=720&quality=80&disable=upscale",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 02:00:00 GMT",
+    "fetched_at": "2026-12-30T07:55:25.370479+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
     "type": "news",
     "source": "BleepingComputer",
