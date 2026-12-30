@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.",
+    "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "image": null,
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 11:31:42 -0500",
+    "fetched_at": "2026-12-30T22:06:14.809411+00:00"
+  },
+  {
+    "id": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "type": "news",
+    "source": "The Record",
+    "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace them for higher-security, post-quantum encryption.",
+    "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "image": "http://cms.therecord.media/uploads/paul_campbell_BTV_Mk_Bwi_T88_unsplash_76264f7989.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 22:00:00 GMT",
+    "fetched_at": "2026-12-30T22:06:16.073217+00:00"
+  },
+  {
+    "id": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+    "type": "news",
+    "source": "The Record",
+    "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+    "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+    "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+    "image": "http://cms.therecord.media/uploads/snapchat_joshua_hoehne_M0gebv_RN_Fb_Y_unsplash_672178d1c3.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 20:52:00 GMT",
+    "fetched_at": "2026-12-30T22:06:16.073249+00:00"
+  },
+  {
+    "id": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+    "type": "news",
+    "source": "The Record",
+    "title": "Rhode Island cancels New Year court dates after cyberattack",
+    "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+    "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+    "image": "http://cms.therecord.media/uploads/Providence_county_courthouse_Rhode_Island_1_ebada5c62c.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 19:55:00 GMT",
+    "fetched_at": "2026-12-30T22:06:16.073276+00:00"
+  },
+  {
+    "id": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+    "type": "news",
+    "source": "The Record",
+    "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+    "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+    "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+    "image": "http://cms.therecord.media/uploads/Singapore_23fda7d4e3.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 18:30:00 GMT",
+    "fetched_at": "2026-12-30T22:06:16.073299+00:00"
+  },
+  {
+    "id": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+    "type": "news",
+    "source": "Palo Alto Unit 42",
+    "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+    "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
+    "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Interview_Category_1505x922-2.jpg",
+    "cves": [],
+    "published": "Wed, 30 Dec 2026 21:00:43 +0000",
+    "fetched_at": "2026-12-30T22:06:16.409442+00:00"
+  },
+  {
     "id": "CVE-2026-107105",
     "type": "advisory",
     "source": "CISA KEV",
