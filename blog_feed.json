@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Vim flaw lets a crafted text file run commands when opened",
+    "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "image": null,
+    "cves": [],
+    "published": "Thu, 31 Dec 2026 03:15:23 -0500",
+    "fetched_at": "2026-12-31T10:58:10.798893+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing...",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg",
+    "cves": [],
+    "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+    "fetched_at": "2026-12-31T10:58:11.074838+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of...",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg",
+    "cves": [],
+    "published": "Thu, 31 Dec 2026 14:18:35 +0530",
+    "fetched_at": "2026-12-31T10:58:11.074892+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768,...",
+    "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg",
+    "cves": [],
+    "published": "Thu, 31 Dec 2026 14:04:19 +0530",
+    "fetched_at": "2026-12-31T10:58:11.074936+00:00"
+  },
+  {
+    "id": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "type": "news",
+    "source": "The Record",
+    "title": "European banks shut off online services as cyberattacks surge",
+    "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the...",
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "image": "http://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
+    "cves": [],
+    "published": "Thu, 31 Dec 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-31T10:58:11.830785+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
     "type": "news",
     "source": "BleepingComputer",
