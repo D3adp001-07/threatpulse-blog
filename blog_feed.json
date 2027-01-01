@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "image": null,
+    "cves": [],
+    "published": "Thu, 31 Dec 2026 15:56:54 -0500",
+    "fetched_at": "2027-01-01T00:37:55.581015+00:00"
+  },
+  {
     "id": "CVE-2026-160777",
     "type": "advisory",
     "source": "CISA KEV",
