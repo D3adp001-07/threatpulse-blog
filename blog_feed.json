@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 01 Jan 2027 08:31:39 -0500",
+    "fetched_at": "2027-01-01T17:26:42.897362+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual...",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg",
+    "cves": [],
+    "published": "Fri, 01 Jan 2027 17:00:00 +0530",
+    "fetched_at": "2027-01-01T17:26:43.130779+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own...",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png",
+    "cves": [],
+    "published": "Fri, 01 Jan 2027 16:50:28 +0530",
+    "fetched_at": "2027-01-01T17:26:43.130818+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we...",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg",
+    "cves": [],
+    "published": "Fri, 01 Jan 2027 16:02:44 +0530",
+    "fetched_at": "2027-01-01T17:26:43.130850+00:00"
+  },
+  {
+    "id": "https://isc.sans.edu/diary/rss/33666",
+    "type": "news",
+    "source": "SANS ISC",
+    "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+    "summary": "Introduction&#xd;",
+    "url": "https://isc.sans.edu/diary/rss/33666",
+    "image": null,
+    "cves": [],
+    "published": "Fri, 01 Jan 2027 13:20:57 GMT",
+    "fetched_at": "2027-01-01T17:26:44.133974+00:00"
+  },
+  {
     "id": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
     "type": "news",
     "source": "The Hacker News",
