@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a...",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg",
+    "cves": [],
+    "published": "Sat, 02 Jan 2027 07:22:58 +0530",
+    "fetched_at": "2027-01-02T06:20:30.825443+00:00"
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
     "type": "news",
     "source": "BleepingComputer",
