@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+    "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone...",
+    "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg",
+    "cves": [],
+    "published": "Sat, 02 Jan 2027 18:00:52 +0530",
+    "fetched_at": "2027-01-02T14:29:45.026485+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+    "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A...",
+    "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2tEQK1DaontcFOgcOf0ypS-PygYon5mfM_9-zZf9NdYyHcRaQVbk1JPQAC45Bs_pNtbU4jh7rXggzGMJnIA9-zhPVc3Dm0n7UqD_Gf9WuxZOL814ZFNV9SGIunebYK8CZKJdYyHQaps_oacSt1u4ob9XXgUH63m8nZOEuHBE2M-PHBpdfKxK_ZzU3Yp8/s1600/bbg-banks.jpg",
+    "cves": [],
+    "published": "Sat, 02 Jan 2027 17:55:16 +0530",
+    "fetched_at": "2027-01-02T14:29:45.026544+00:00"
+  },
+  {
+    "id": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+    "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said...",
+    "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw02BlPmqsiAOIRGNyLAzDpS4blG4Vo8FrA0NlrOaf2Dwzw-NZhyphenhyphenisgC1aJdeU2p97bpZFoFWhrrVshK4_YAuII9gb3keD51B1QWecbaJMgl8-JNuK-6bgv9Av1s1cK5MA9r-zQj_VY2-qNv3C4oUY3eznpigvgEgDp87alwqY1UYpAoimwIgMbIK2oKM/s1600/almalinux.jpg",
+    "cves": [],
+    "published": "Sat, 02 Jan 2027 17:30:38 +0530",
+    "fetched_at": "2027-01-02T14:29:45.026584+00:00"
+  },
+  {
     "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
     "type": "news",
     "source": "The Hacker News",
